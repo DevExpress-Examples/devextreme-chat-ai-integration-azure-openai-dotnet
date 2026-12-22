@@ -5,7 +5,7 @@
     "target": "ES2020",
     "useDefineForClassFields": true,
     "lib": ["ES2020", "DOM", "DOM.Iterable"],
-    "types": ["node", "estree"],
+    "types": ["node", "estree", "vitest/globals"],
     "module": "ESNext",
     "skipLibCheck": true,
     /* Bundler mode */
