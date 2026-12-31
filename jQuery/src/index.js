@@ -119,12 +119,10 @@ $(() => {
     });
 
     try {
-      // eslint-disable-next-line spellcheck/spell-checker
       const aiMessage = await getAIResponse(message);
       setTimeout(() => {
         component.option({ typingUsers: [] });
         const dataSource = component.getDataSource();
-        // eslint-disable-next-line spellcheck/spell-checker
         dataSource.store().push([{ type: 'insert', data: aiMessage }]);
       }, 200);
     } catch (err) {
